@@ -38,6 +38,7 @@ const LOADERS: Readonly<Record<string, Command["load"]>> = {
   config: () => import("./config.ts"),
   doctor: () => import("./doctor.ts"),
   unlock: () => import("./unlock.ts"),
+  backup: () => import("./backup.ts"),
   adapter: () => import("./adapter.ts"),
   logs: () => import("./logs.ts"),
   self: () => import("./self.ts"),
